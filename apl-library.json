@@ -1,0 +1,20 @@
+{
+  "name": "jpylyzer",
+  "package": "jpylyzer",
+  "version": "1.0.0",
+  "title": "مكتبة jpylyzer للغة APL",
+  "description": "مكتبة jpylyzer للغة APL. كلمات عربية للغة APL تلف حزمة jpylyzer.",
+  "entry": "jpylyzer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jpylyzer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jpylyzer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jpylyzer"
+}
